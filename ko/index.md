@@ -10,6 +10,8 @@ lang: ko
 
 초키보드는 아이패드로 수업하는 선생님을 위한 수업 판서 앱입니다.
 
+<p><a class="btn btn-primary" href="https://apps.apple.com/kr/app/id6806718565">App Store에서 iPad용 초키보드 받기</a></p>
+
 English: [Chalkieboard](/?lang=en)
 
 - 판서와 교과별 도구
@@ -36,7 +38,7 @@ English: [Chalkieboard](/?lang=en)
 
 ## 초키보드 테스터 안내
 
-아이패드로 수업하는 선생님을 위한 Chalkieboard(초키보드)의 정식 출시 전 테스트에 함께할 선생님을 모십니다. 테스트 앱은 Apple TestFlight로 제공합니다.
+수업에 쓰려면 위 App Store 링크에서 정식 버전을 설치하세요. TestFlight는 초대를 받아 베타 버전을 시험해 보고 싶은 분을 위한 별도 경로입니다.
 
 
 ## 필요한 것

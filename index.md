@@ -9,6 +9,8 @@ permalink: /
 
 Chalkieboard is a lesson board for teachers who teach from an iPad.
 
+<p><a class="btn btn-primary" href="https://apps.apple.com/kr/app/id6806718565">Download on the App Store (Korea)</a></p>
+
 한국어: [초키보드](/ko/)
 
 - Handwriting on the board, plus subject tools
@@ -35,7 +37,7 @@ Chalkieboard is a lesson board for teachers who teach from an iPad.
 
 ## Test Chalkieboard
 
-Help test Chalkieboard before its public release. The test version is distributed through Apple TestFlight.
+For everyday use, install the public version from the App Store above. TestFlight is only for testing beta builds and requires an invitation.
 
 
 ## What you need
