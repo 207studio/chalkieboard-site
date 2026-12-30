@@ -9,7 +9,7 @@ permalink: /legal/terms/
 
 한국어: [이용약관](/ko/legal/terms/)
 
-**Effective date: September 24, 2026**
+**Effective date: December 30, 2026**
 
 ---
 
@@ -44,10 +44,9 @@ your classes by timetable and lesson, and send the screen to an external display
 - **Chalkieboard Pro** (an auto-renewing subscription) unlocks unlimited class time,
   unlimited materials, and the ability to prepare classes on a Mac or Windows PC through
   the iCloud folder and to sync between devices.
-  The price and billing period are shown on the purchase screen. For the monthly
-  subscription, a 1-month free trial applies only if the App Store recognizes you as
-  eligible for a free trial and the offer is available. The annual subscription has no
-  introductory free trial.
+  The price and billing period are shown on the purchase screen. Any introductory free
+  trial or promotional offer period shown on the purchase screen applies only if the App
+  Store recognizes you as eligible and the offer is available.
 - Payment, refunds and subscription management all follow **App Store rules**. Refunds
   must be requested from Apple. The developer cannot process them directly.
 - The subscription renews automatically unless you cancel it at least 24 hours before the
